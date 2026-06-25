@@ -1,0 +1,17 @@
+# Build
+target/
+*.class
+dependency-reduced-pom.xml
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS / misc
+*.log
+.DS_Store
